@@ -1,1 +1,1 @@
-#Lab 3: Transistors as switches#
+**Lab 3: Transistors as switches**
